@@ -1,0 +1,16 @@
+[submodule "veeam"]
+	path = veeam
+	url = https://github.com/k00laidIT/veeam-wazuh.git
+	branch = worktree-veeam-wazuh-13.1
+[submodule "unifi"]
+	path = unifi
+	url = https://github.com/k00laidIT/Wazuh-Unifi.git
+	branch = master
+[submodule "truenas"]
+	path = truenas
+	url = https://github.com/k00laidIT/wazuh-truenas.git
+	branch = main
+[submodule "vsphere"]
+	path = vsphere
+	url = https://github.com/k00laidIT/wazuh-vsphere.git
+	branch = main
