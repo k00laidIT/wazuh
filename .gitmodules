@@ -1,7 +1,7 @@
 [submodule "veeam"]
 	path = veeam
 	url = https://github.com/k00laidIT/veeam-wazuh.git
-	branch = worktree-veeam-wazuh-13.1
+	branch = main
 [submodule "unifi"]
 	path = unifi
 	url = https://github.com/k00laidIT/Wazuh-Unifi.git
